@@ -2,7 +2,7 @@ export const INITIAL_USERS = [
   {
     id: "u-buyer",
     name: "Alex Rivera",
-    email: "buyer@hiddendimes.io",
+    email: "buyer@Scores.io",
     password: "Buyer123!",
     role: "buyer",
     sellerStatus: "none",
@@ -10,7 +10,7 @@ export const INITIAL_USERS = [
   {
     id: "u-seller-ok",
     name: "Kanto Vintage Supply",
-    email: "seller@hiddendimes.io",
+    email: "seller@Scores.io",
     password: "Seller123!",
     role: "seller",
     sellerStatus: "approved",
@@ -18,7 +18,7 @@ export const INITIAL_USERS = [
   {
     id: "u-seller-pend",
     name: "Manila Bale Collective",
-    email: "pending@hiddendimes.io",
+    email: "pending@Scores.io",
     password: "Seller123!",
     role: "seller",
     sellerStatus: "pending",
@@ -26,7 +26,7 @@ export const INITIAL_USERS = [
   {
     id: "u-admin",
     name: "Scores Admin",
-    email: "admin@hiddendimes.io",
+    email: "admin@Scores.io",
     password: "Admin123!",
     role: "admin",
     sellerStatus: "approved",

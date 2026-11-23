@@ -53,7 +53,7 @@ export default function AiConciergeWidget({ adminOnline, currentUser, onEscalate
     if (q.includes("bid") || q.includes("auction")) {
       return "Live Auctions require bids above the current bid plus minimum increment. Winning bidders complete checkout under Escrow protection.";
     }
-    return "All purchases are covered by RELIC Escrow (72-hour inspection window). Click 'Escalate to Admin' below if you need human review.";
+    return "All purchases are covered by Scores Escrow (72-hour inspection window). Click 'Escalate to Admin' below if you need human review.";
   };
 
   const handleSend = async (e) => {

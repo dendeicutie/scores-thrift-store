@@ -22,7 +22,7 @@ export default function BagDrawer({ open, onClose, bag, onRemoveItem, onClearBag
               <CheckCircle2 className="w-12 h-12 mx-auto text-emerald-600" />
               <h3 className="text-lg font-bold">Escrow Order Confirmed</h3>
               <p className="text-sm text-neutral-600">
-                Your funds are held safely in RELIC Escrow until you confirm item condition upon arrival.
+                Your funds are held safely in Scores Escrow until you confirm item condition upon arrival.
               </p>
             </div>
           ) : bag.length === 0 ? (

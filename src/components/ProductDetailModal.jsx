@@ -127,7 +127,7 @@ export default function ProductDetailModal({
 
             <p className="text-[11px] text-neutral-500 flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-700 shrink-0" />
-              Protected by RELIC Escrow. Funds release only after delivery verification.
+              Protected by Scores Escrow. Funds release only after delivery verification.
             </p>
           </div>
         </div>
